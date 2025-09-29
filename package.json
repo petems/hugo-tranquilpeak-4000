@@ -75,7 +75,7 @@
     "grunt-sync": "^0.8.2",
     "grunt-text-replace": "^0.4.0",
     "include-all": "^4.0.3",
-    "jest": "^30.0.5",
+    "jest": "^30.2.0",
     "jest-environment-jsdom": "^30.0.5",
     "load-grunt-tasks": "^5.1.0",
     "nanoid": "^3.1.23",
