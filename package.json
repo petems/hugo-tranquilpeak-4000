@@ -58,7 +58,7 @@
   "homepage": "https://github.com/petems/hugo-tranquilpeak-4000",
   "devDependencies": {
     "@playwright/test": "^1.54.2",
-    "allure-playwright": "^3.3.3",
+    "allure-playwright": "^3.4.2",
     "eslint": "^8.57.0",
     "eslint-config-google": "^0.14.0",
     "grunt": "^1.4.1",
